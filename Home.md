@@ -23,7 +23,7 @@ When the application runs, click on open application folder
 
 work in htdoc and create folders for every site you need
 
-## runnig xamp in manage server 
+### runnig xamp in manage server 
 if some option is not working like msql, change the port 
 
 if apache web server does not run 
