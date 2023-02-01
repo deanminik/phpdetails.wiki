@@ -2,7 +2,7 @@
 
 ## Form + login + msql PDO + POO
 
-form.php
+**form.php**
 ```
 <form action="login.php" method="post">
 
@@ -14,4 +14,57 @@ form.php
 
 </form>
 
+```
+
+**Login.php**
+```
+<?php
+
+class Database
+{
+    private $servername;
+    private $username;
+    private $password;
+    private $dbname;
+    private $conn;
+
+    public function __construct($servername, $username, $password, $dbname)
+    {
+        $this->servername = $servername;
+        $this->username = $username;
+        $this->password = $password;
+        $this->dbname = $dbname;
+    }
+
+    public function connect()
+    {
+        try {
+            $this->conn = new PDO("mysql:host=$this->servername;dbname=$this->dbname", $this->username, $this->password);
+            $this->conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+            return $this->conn;
+        } catch (PDOException $e) {
+            die('Connection failed:  ' . $e->getMessage());
+        }
+    }
+}
+
+$username = $_POST['inputName'];
+$password = $_POST['inputPassword'];
+
+$database = new Database("127.0.0.1:3406", "dev", "secret", "testingPhp");
+$conn = $database->connect();
+
+// $stmt the meaning = statement
+$stmt = $conn->prepare("SELECT * FROM users WHERE user_name=:username AND user_password=:password");
+$stmt->bindParam(':username', $username);
+$stmt->bindParam(':password', $password);
+$stmt->execute();
+
+if ($stmt->rowCount() > 0) {
+    echo "Welcome, " . $username;
+} else {
+    echo "Wrong username or password";
+}
+
+$conn = null;
 ```
