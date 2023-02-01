@@ -67,7 +67,7 @@ if ($stmt->rowCount() > 0) {
 $conn = null;
 ```
 
-**register.php**
+### Inserts
 To insert it into the database, just replace this line of code:
 ```
 $stmt = $conn->prepare("SELECT * FROM users WHERE user_name=:username AND user_password=:password");
