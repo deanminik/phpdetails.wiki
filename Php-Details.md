@@ -1,5 +1,3 @@
-# Php Details
-
 ## Form + login + msql PDO + POO
 
 **form.php**
