@@ -12,13 +12,13 @@ form.php
                 </div>
                 <label for="inputName">Name</label>
                 <div>
-                    <input type="text" class="form-control" name="inputName" id="inputUsername" placeholder="">
+                    <input type="text" name="inputName">
                 </div>
             </div>
             <div>
                 <label for="inputPassword">Password</label>
                 <div>
-                    <input type="password" class="form-control" name="inputPassword" id="inputPassword" placeholder="">
+                    <input type="password" name="inputPassword">
                 </div>
             </div>
 
