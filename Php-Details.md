@@ -76,4 +76,5 @@ for this one
 ```
 $stmt = $conn->prepare("INSERT INTO users (user_name, user_password) VALUES (:username, :password)");
 ```
-<iframe src="https://drive.google.com/file/d/19GIoRAH-OhVwfLCgmwWea1aoorapDHEW/view?usp=share_link" frameborder="0" style="width:100%; height:500px;"></iframe>
+![gif_name](https://drive.google.com/file/d/19GIoRAH-OhVwfLCgmwWea1aoorapDHEW/view?usp=share_link)
+
