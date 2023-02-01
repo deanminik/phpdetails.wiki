@@ -76,3 +76,4 @@ for this one
 ```
 $stmt = $conn->prepare("INSERT INTO users (user_name, user_password) VALUES (:username, :password)");
 ```
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
