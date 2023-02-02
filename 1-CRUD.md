@@ -267,4 +267,5 @@ header("location:index.php");
     ?>
 </body>
 
+```
 ![gif_pagination](https://drive.google.com/uc?export=view&id=1wCuKoOC_uvARnXrW0JPSqbBn6NfCJYu6)
