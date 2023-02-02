@@ -57,37 +57,49 @@ $conn = $database->connect();
     //Now we need to store our result set in an object array 
 
     $registers = $stmt->fetchAll(PDO::FETCH_OBJ); //Our objects Array
+
     ?>
-    <table class="table">
-        <thead>
-            <tr>
-                <th>ID</th>
-                <th>Name</th>
-                <th>Last Name</th>
-                <th>Address</th>
-                <th>Actions</th>
-            </tr>
-        </thead>
-        <tbody>
+    <div class="container">
+        <div class="row justify-content-center align-items-center g-2">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Last Name</th>
+                        <th>Address</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
 
-            <?php foreach ($registers as $person) : ?>
+                    <?php foreach ($registers as $person) : ?>
 
-                <tr>
-                    <td><?php echo $person->id ?></td>
-                    <td><?php echo $person->ud_name ?></td>
-                    <td><?php echo $person->ud_lastname ?></td>
-                    <td><?php echo $person->ud_address ?></td>
-                    <td></td>
-                    <td>
-                        <button type="button" class="btn btn-danger">Delete</button>
-                        <button type="button" class="btn btn-warning">Update</button>
-                        <button type="button" class="btn btn-success">Insert</button>
-                    </td>
-                </tr>
+                        <tr>
+                            <td><?php echo $person->id ?></td>
+                            <td><?php echo $person->ud_name ?></td>
+                            <td><?php echo $person->ud_lastname ?></td>
+                            <td><?php echo $person->ud_address ?></td>
 
-            <?php endforeach; ?>
+                            <td>
+                                <button type="button" class="btn btn-danger">Delete</button>
+                                <button type="button" class="btn btn-warning">Update</button>
+                            </td>
+                        </tr>
+                    <?php endforeach; ?>
+                    <tr>
+                        <td></td>
+                        <td><input type="text" name="inputName"></input></td>
+                        <td><input type="text" name="inputLastname"></input></td>
+                        <td><input type="text" name="inputAddress"></input></td>
+                        <td>
+                            <button type="button" class="btn btn-success">Insert</button>
+                        </td>
+                    </tr>
 
-        </tbody>
-    </table>
+                </tbody>
+            </table>
+        </div>
+    </div>
 </body>
 ```
