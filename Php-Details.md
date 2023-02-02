@@ -90,4 +90,9 @@ From the database interface this will be encrypted.
 $encrypted_password = password_hash($password, PASSWORD_DEFAULT);
 ```
 
+You can change the cost by adding a parameter, with an array at the end like this:
+
+```
+$encrypted_password = password_hash($password, PASSWORD_DEFAULT, array("cost"=>12));
+```
 
