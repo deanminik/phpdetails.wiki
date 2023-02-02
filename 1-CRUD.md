@@ -1,6 +1,12 @@
 ## Foreach 
 Is your best friend to read all objects created in an array 
 
+```
+<?php foreach ($myarray as $object) : ?>
+    //your html code
+<?php endforeach; ?>
+```
+
 ## POO Database 
 ```
 <?php
