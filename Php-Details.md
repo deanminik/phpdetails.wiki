@@ -78,7 +78,12 @@ $stmt = $conn->prepare("INSERT INTO users (user_name, user_password) VALUES (:us
 ```
 
 
+## Encryption of password
 
+Just add this new line after the password variable of the previous code
 
+```
+$encrypted_password = password_hash($password, PASSWORD_DEFAULT);
+```
 
 
