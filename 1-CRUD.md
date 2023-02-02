@@ -51,7 +51,7 @@ $database = new Database("127.0.0.1:3406", "dev", "secret", "testingPhp");
 $conn = $database->connect();
 ```
 
-## view.php
+## view.php with Read and Insert 
 
 ```
 <body>
@@ -64,49 +64,63 @@ $conn = $database->connect();
 
     $registers = $stmt->fetchAll(PDO::FETCH_OBJ); //Our objects Array
 
+    if (isset($_POST["inputInsert"])) {
+        //if you have pushed the input with the name inputInsert, then do this ->
+        $name = $_POST["inputName"];
+        $lastname = $_POST["inputLastname"];
+        $address = $_POST["inputAddress"];
+
+        $sql = "INSERT INTO user_data (ud_name, ud_lastname, ud_address) VALUES (:name, :lastname, :address)";
+        $result = $conn->prepare($sql);
+        $result->execute(array(":name" => $name, ":lastname" => $lastname, ":address" => $address));
+        header("Location:index.php");
+    }
+
     ?>
     <div class="container">
         <div class="row justify-content-center align-items-center g-2">
-            <table class="table">
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Name</th>
-                        <th>Last Name</th>
-                        <th>Address</th>
-                        <th>Actions</th>
-                    </tr>
-                </thead>
-                <tbody>
-
-                    <?php foreach ($registers as $person) : ?>
-
+            <form action="<?php echo $_SERVER['PHP_SELF'] ?>" method="post">
+                <table class="table">
+                    <thead>
                         <tr>
-                            <td><?php echo $person->id ?></td>
-                            <td><?php echo $person->ud_name ?></td>
-                            <td><?php echo $person->ud_lastname ?></td>
-                            <td><?php echo $person->ud_address ?></td>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Last Name</th>
+                            <th>Address</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
 
+                        <?php foreach ($registers as $person) : ?>
+
+                            <tr>
+                                <td><?php echo $person->id ?></td>
+                                <td><?php echo $person->ud_name ?></td>
+                                <td><?php echo $person->ud_lastname ?></td>
+                                <td><?php echo $person->ud_address ?></td>
+
+                                <td>
+                                    <a href="delete.php?id=<?php echo $person->id ?>" type="button" class="btn btn-danger">Delete</a>
+                                    <a href="edit.php?id=<?php echo $person->id ?>& name=<?php echo $person->ud_name ?> & lastname=<?php echo $person->ud_lastname ?> & address=<?php echo $person->ud_address ?>"><input class="btn btn-warning" type="button" name="inputUpdate" value="Update"></a>
+                                </td>
+                            </tr>
+                        <?php endforeach; ?>
+                        <tr>
+                            <td></td>
+                            <td><input type="text" name="inputName"></input></td>
+                            <td><input type="text" name="inputLastname"></input></td>
+                            <td><input type="text" name="inputAddress"></input></td>
                             <td>
-                                <button type="button" class="btn btn-danger">Delete</button>
-                                <button type="button" class="btn btn-warning">Update</button>
+                                <button type="submit" class="btn btn-success" name="inputInsert">Insert</button>
                             </td>
                         </tr>
-                    <?php endforeach; ?>
-                    <tr>
-                        <td></td>
-                        <td><input type="text" name="inputName"></input></td>
-                        <td><input type="text" name="inputLastname"></input></td>
-                        <td><input type="text" name="inputAddress"></input></td>
-                        <td>
-                            <button type="button" class="btn btn-success">Insert</button>
-                        </td>
-                    </tr>
-
-                </tbody>
-            </table>
+                    </tbody>
+                </table>
+            </form>
         </div>
     </div>
+
 </body>
 ```
 
