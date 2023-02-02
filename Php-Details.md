@@ -77,7 +77,7 @@ for this one
 $stmt = $conn->prepare("INSERT INTO users (user_name, user_password) VALUES (:username, :password)");
 ```
 
-![gif_name](https://drive.google.com/uc?export=view&id=19GIoRAH-OhVwfLCgmwWea1aoorapDHEW)
+
 
 
 
