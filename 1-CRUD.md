@@ -34,3 +34,60 @@ class Database
 }
 
 ```
+
+## Connection.php
+
+```
+<?php
+include("./database.php");
+
+$database = new Database("127.0.0.1:3406", "dev", "secret", "testingPhp");
+$conn = $database->connect();
+```
+
+## view.php
+
+```
+<body>
+    <?php
+    include("./connection.php");
+
+    $stmt = $conn->query("SELECT * FROM user_data"); //resultset
+
+    //Now we need to store our result set in an object array 
+
+    $registers = $stmt->fetchAll(PDO::FETCH_OBJ); //Our objects Array
+    ?>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Last Name</th>
+                <th>Address</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+
+            <?php foreach ($registers as $person) : ?>
+
+                <tr>
+                    <td><?php echo $person->id ?></td>
+                    <td><?php echo $person->ud_name ?></td>
+                    <td><?php echo $person->ud_lastname ?></td>
+                    <td><?php echo $person->ud_address ?></td>
+                    <td></td>
+                    <td>
+                        <button type="button" class="btn btn-danger">Delete</button>
+                        <button type="button" class="btn btn-warning">Update</button>
+                        <button type="button" class="btn btn-success">Insert</button>
+                    </td>
+                </tr>
+
+            <?php endforeach; ?>
+
+        </tbody>
+    </table>
+</body>
+```
