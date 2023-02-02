@@ -1,3 +1,25 @@
+## SQL injection prevent malicious code
+
+### htmlentities 
+
+is a PHP function that converts all applicable characters to their corresponding HTML entities. This is useful for displaying text on a web page and prevents malicious code injection, as it encodes characters like < and > into their HTML entity form < and > respectively, which are not executed by the browser as HTML.
+
+```
+$str = "<p>Hello World!</p>";
+echo htmlentities($str);
+```
+output
+&lt;p&gt;Hello World!&lt;/p&gt;
+
+### addslashes 
+Is a PHP function that returns a string with backslashes added before characters that need to be escaped. Backslashes are added before the following characters: \x00, \n, \r, , ', " and \x1a. This is useful when working with strings that will be used in a database query, as it helps to prevent SQL injection attacks.
+
+```
+$str = "I'm learning PHP";
+echo addslashes($str);
+```
+output
+I\'m learning PHP
 ## Form + login + msql PDO + POO
 
 **form.php**
@@ -96,25 +118,64 @@ You can change the cost by adding a parameter, with an array at the end like thi
 $encrypted_password = password_hash($password, PASSWORD_DEFAULT, array("cost"=>12));
 ```
 
-## SQL injection prevent malicious code
-
-### htmlentities 
-
-is a PHP function that converts all applicable characters to their corresponding HTML entities. This is useful for displaying text on a web page and prevents malicious code injection, as it encodes characters like < and > into their HTML entity form < and > respectively, which are not executed by the browser as HTML.
+### Login with encrypted passwords 
 
 ```
-$str = "<p>Hello World!</p>";
-echo htmlentities($str);
-```
-output
-&lt;p&gt;Hello World!&lt;/p&gt;
+<?php
 
-### addslashes 
-Is a PHP function that returns a string with backslashes added before characters that need to be escaped. Backslashes are added before the following characters: \x00, \n, \r, , ', " and \x1a. This is useful when working with strings that will be used in a database query, as it helps to prevent SQL injection attacks.
+class Database
+{
+    private $servername;
+    private $username;
+    private $password;
+    private $dbname;
+    private $conn;
 
+    public function __construct($servername, $username, $password, $dbname)
+    {
+        $this->servername = $servername;
+        $this->username = $username;
+        $this->password = $password;
+        $this->dbname = $dbname;
+    }
+
+    public function connect()
+    {
+        try {
+            $this->conn = new PDO("mysql:host=$this->servername;dbname=$this->dbname", $this->username, $this->password);
+            $this->conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+            return $this->conn;
+        } catch (PDOException $e) {
+            die('Connection failed:  ' . $e->getMessage());
+        }
+    }
+}
+
+$username = htmlentities(addslashes($_POST['inputName']));
+$password = htmlentities(addslashes($_POST['inputPassword']));
+
+$database = new Database("127.0.0.1:3406", "dev", "secret", "testingPhp");
+$conn = $database->connect();
+
+$stmt = $conn->prepare("SELECT * FROM users WHERE user_name= :username");
+$stmt->bindParam(':username', $username);
+
+$stmt->execute();
+
+while ($register = $stmt->fetch(PDO::FETCH_ASSOC)) {
+
+    if (password_verify($password, $register['user_password'])) {
+
+        echo "Welcome, " . $username;
+    } else {
+        echo "Wrong username or password";
+    }
+}
+
+$conn = null;
+
+$stmt->closeCursor(); // closeCursor method is called to close the cursor and release its resources.
 ```
-$str = "I'm learning PHP";
-echo addslashes($str);
-```
-output
-I\'m learning PHP
+
+
+
