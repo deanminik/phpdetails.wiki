@@ -96,3 +96,25 @@ You can change the cost by adding a parameter, with an array at the end like thi
 $encrypted_password = password_hash($password, PASSWORD_DEFAULT, array("cost"=>12));
 ```
 
+## SQL injection prevent malicious code
+
+### htmlentities 
+
+is a PHP function that converts all applicable characters to their corresponding HTML entities. This is useful for displaying text on a web page and prevents malicious code injection, as it encodes characters like < and > into their HTML entity form < and > respectively, which are not executed by the browser as HTML.
+
+```
+$str = "<p>Hello World!</p>";
+echo htmlentities($str);
+```
+output
+&lt;p&gt;Hello World!&lt;/p&gt;
+
+### addslashes 
+Is a PHP function that returns a string with backslashes added before characters that need to be escaped. Backslashes are added before the following characters: \x00, \n, \r, , ', " and \x1a. This is useful when working with strings that will be used in a database query, as it helps to prevent SQL injection attacks.
+
+```
+$str = "I'm learning PHP";
+echo addslashes($str);
+```
+output
+I\'m learning PHP
