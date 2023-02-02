@@ -110,7 +110,7 @@ $conn = $database->connect();
 
 include ("./connection.php");
 
-$id=$_GET["id"];
+$id=$_GET["id"]; //The id came from the parameter(?) of a <a> btn delete 
 
 $conn->query("DELETE FROM user_data WHERE id='$id'");
 
