@@ -1,8 +1,8 @@
 The recommendation is a directory of the project inside 3 directories with model, view, and controller
 
-## Error detected from the server
+## Errors detected from the server
 
-_Closed without sending a request; it was probably just an unused speculative preconnection_
+**_Closed without sending a request; it was probably just an unused speculative preconnection_**
 
 Do not worry about it, is the connection with the CDN in bootstrap, you can confirm just by commenting on that line inside the header 
 
