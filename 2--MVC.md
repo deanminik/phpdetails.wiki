@@ -1,5 +1,8 @@
 The recommendation is a directory of the project inside 3 directories with model, view, and controller
 
+To run the program add the controllers to the index, and activate the server from the index.php not from the internal pages like model, views etc. 
+
+
 ## Errors detected from the server
 
 **_Closed without sending a request; it was probably just an unused speculative preconnection_**
