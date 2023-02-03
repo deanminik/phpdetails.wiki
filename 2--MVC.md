@@ -1,1 +1,11 @@
-The recommendation is a directory of the project and inside 3 directories with model, view and controller
+The recommendation is a directory of the project inside 3 directories with model, view, and controller
+
+## Error detected from the server
+
+_Closed without sending a request; it was probably just an unused speculative preconnection_
+
+Do not worry about it, is the connection with the CDN in bootstrap, you can confirm just by commenting on that line inside the header 
+
+https://forum.laravel-livewire.com/t/artisan-serve-closed-without-sending-a-request/2419
+_That “not sent request” was possibly caused by a bootstrap dropdown (or it’s modification) and the whole issue was a typo… in “wire:click”._
+_:slight_smile: Sorry for bothering you with that._
