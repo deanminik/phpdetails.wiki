@@ -23,6 +23,9 @@ I\'m learning PHP
 
 ## Upload images
 To upload images with specifications is important to add nested conditionals for every variable like this example:
+
+See more details in this commit: https://github.com/deanminik/phpdetails/commit/bebeb33f823c80bc00b0d531a62683d16e8a224f 
+
 ```
 $image_name = $_FILES['inputImage']['name'];
 
