@@ -1,5 +1,7 @@
 The recommendation is a directory of the project inside 3 directories with model, view, and controller
 
+For more details use the manual PHP and MySQL located in drive, also see the commit [CRUD and MVC] in the directory MVC which also is implementing R from CRUD functions
+
 To run the program add the controllers to the index, and activate the server from the index.php not from the internal pages like model, views etc. 
 
 
