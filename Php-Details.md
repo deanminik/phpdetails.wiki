@@ -253,3 +253,35 @@ we will get this:
 
 ![image](https://user-images.githubusercontent.com/43184649/222946190-1e1117e6-ec6e-4d72-8354-e8621ce79a67.png)
 
+**Try this**
+```
+php -v
+
+```
+if you get this in your console:
+
+![image](https://user-images.githubusercontent.com/43184649/222947965-0d63ff03-bd78-44d9-bd91-d3872842f347.png)
+
+The installation is completed
+
+### How to use the debug
+
+**click here.**
+
+![image](https://user-images.githubusercontent.com/43184649/222948015-6e43df2f-2bc0-4d44-8aa2-0d6b7ad20ebc.png)
+
+**Add a breakpoint **
+
+![image](https://user-images.githubusercontent.com/43184649/222948041-5b669c83-54f1-453f-87b8-d064eccd4491.png)
+
+**Click in the launch script **
+
+![image](https://user-images.githubusercontent.com/43184649/222948086-d28b2a67-3d35-4e1f-bf59-2c2f38081f56.png)
+
+**play in start debugging **
+
+![image](https://user-images.githubusercontent.com/43184649/222948133-b52f832b-f193-4f80-9b2a-f0a66380409d.png)
+
+![image](https://user-images.githubusercontent.com/43184649/222948356-6b3fe5b0-0eff-4bf0-822f-8ba7c3b03bab.png)
+
+
