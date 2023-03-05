@@ -220,5 +220,12 @@ https://xdebug.org/docs/install
 
 Also, install it from that page 
 
+![image](https://user-images.githubusercontent.com/43184649/222945823-dcd6a9db-a0fa-4082-bac1-61eab413c5ce.png)
+
+Then click here to see what do we need 
+
+![image](https://user-images.githubusercontent.com/43184649/222945897-40eca213-3d1e-4c33-92e3-9d7a0bc1ecf4.png)
+
+
 
 
