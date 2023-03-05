@@ -224,8 +224,32 @@ Also, install it from that page
 
 Then click here to see what do we need 
 
+![image](https://user-images.githubusercontent.com/43184649/222945945-499aab2a-3ca7-4ff7-bb0d-f115e51ef182.png)
+
+
 ![image](https://user-images.githubusercontent.com/43184649/222945897-40eca213-3d1e-4c33-92e3-9d7a0bc1ecf4.png)
 
+Know we need to see the info on our project.
+Add this code to index.php 
 
+```
+phpinfo();
+```
 
+save and open it in a browser, then right-click, and click the source of the page.
+Then we will see something like this 
+
+![image](https://user-images.githubusercontent.com/43184649/222946097-e2e3c4cb-b44d-420e-9755-223ede3cfbcd.png)
+
+that's the info of the technologies that we are using  
+
+![image](https://user-images.githubusercontent.com/43184649/222946150-528d348c-fc9a-4bd6-b345-cbc27d881cd2.png)
+
+copy that into the wizard opened 
+
+![image](https://user-images.githubusercontent.com/43184649/222946172-83a0f99c-0af9-474b-80ad-645523f9dcc9.png)
+
+we will get this:
+
+![image](https://user-images.githubusercontent.com/43184649/222946190-1e1117e6-ec6e-4d72-8354-e8621ce79a67.png)
 
