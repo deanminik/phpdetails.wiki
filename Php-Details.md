@@ -213,6 +213,12 @@ $conn = null;
 
 $stmt->closeCursor(); // closeCursor method is called to close the cursor and release its resources.
 ```
+## Debug in php visual code 
+![image](https://user-images.githubusercontent.com/43184649/222944164-63492833-7149-4258-83cb-63192714c03d.png)
+
+https://xdebug.org/docs/install
+
+Also, install it from that page 
 
 
 
