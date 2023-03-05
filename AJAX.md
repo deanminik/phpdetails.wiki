@@ -40,3 +40,10 @@ To use it, you can implement it using CDN head. Search for new versions
     </script>
 </body>
 ```
+In the URL 
+![image](https://user-images.githubusercontent.com/43184649/222937898-ee3ac908-5f33-465f-8eff-4409949b75ac.png)
+We create a file with all functions we need, for example, a simple echo 
+![image](https://user-images.githubusercontent.com/43184649/222937931-24cdc61a-28e8-475c-a5b4-9b81bc1cf289.png)
+![image](https://user-images.githubusercontent.com/43184649/222937936-547a85bd-d988-46d6-b93d-eafd8d436afc.png)
+
+ 
