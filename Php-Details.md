@@ -288,4 +288,7 @@ The installation is completed
 ## Passing Arguments by Reference
 ![image](https://user-images.githubusercontent.com/43184649/234716700-65c98093-c02c-48ca-b259-456f04c85590.png)
 
+![image](https://user-images.githubusercontent.com/43184649/234717823-b849eb55-933f-492e-aff2-1d9d108e3b44.png)
+
+![image](https://user-images.githubusercontent.com/43184649/234717966-5d8bb346-b833-4b54-9156-fc6b0fedced3.png)
 
