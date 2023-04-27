@@ -292,3 +292,12 @@ The installation is completed
 
 ![image](https://user-images.githubusercontent.com/43184649/234717966-5d8bb346-b833-4b54-9156-fc6b0fedced3.png)
 
+## OOP
+
+### Inheritance 
+
+![image](https://user-images.githubusercontent.com/43184649/234763228-a80a45a0-4ae8-458d-ba6a-afd2994c4068.png)
+![image](https://user-images.githubusercontent.com/43184649/234763257-fa13eb9f-7ae2-44f8-be04-b2a0501fedd2.png)
+![image](https://user-images.githubusercontent.com/43184649/234763287-b4220b68-e3ab-410e-8e07-dfdd465de227.png)
+![image](https://user-images.githubusercontent.com/43184649/234763309-f4db6b0e-e7ea-4ea4-81a6-bfdb868b6f9b.png)
+
