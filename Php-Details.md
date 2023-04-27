@@ -301,3 +301,13 @@ The installation is completed
 ![image](https://user-images.githubusercontent.com/43184649/234763287-b4220b68-e3ab-410e-8e07-dfdd465de227.png)
 ![image](https://user-images.githubusercontent.com/43184649/234763309-f4db6b0e-e7ea-4ea4-81a6-bfdb868b6f9b.png)
 
+### abstraction 
+
+So practically is to create a contract to use its methods in the child classes.
+In the abstract class, you cannot make an instance normally, but it is possible just call directly using ::
+**Also, the abstract method must be empty.** to rewrite in the child class 
+
+
+![image](https://user-images.githubusercontent.com/43184649/234773860-78016449-d720-4fce-b558-265d15c3249e.png)
+
+![image](https://user-images.githubusercontent.com/43184649/234774225-1f2ba779-f89f-4fc3-85db-ad0223d10cfd.png)
