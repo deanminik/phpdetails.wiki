@@ -343,4 +343,12 @@ If you do not need more specifications you can just press only enter on every qu
 
 ![image](https://user-images.githubusercontent.com/43184649/235318720-1f12600d-15f1-416b-87cf-b68d3649b9d5.png)
 
+Also, add this code to your index file
 
+```
+require 'vendor/autoload.php';
+```
+![image](https://user-images.githubusercontent.com/43184649/235319028-8b9d4dce-7705-4f1b-a294-33f26524150c.png)
+
+
+The src is to create all the files of your MVC project 
