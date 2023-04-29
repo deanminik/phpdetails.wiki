@@ -340,6 +340,7 @@ composer init
 ![image](https://user-images.githubusercontent.com/43184649/235318688-b84243db-a0aa-4ced-b5a0-e44fb1707af2.png)
 
 If you do not need more specifications you can just press only enter on every question
+
 ![image](https://user-images.githubusercontent.com/43184649/235318720-1f12600d-15f1-416b-87cf-b68d3649b9d5.png)
 
 
