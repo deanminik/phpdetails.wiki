@@ -322,3 +322,24 @@ In the abstract class, you cannot make an instance normally, but it is possible 
 ![image](https://user-images.githubusercontent.com/43184649/234773860-78016449-d720-4fce-b558-265d15c3249e.png)
 
 ![image](https://user-images.githubusercontent.com/43184649/234774225-1f2ba779-f89f-4fc3-85db-ad0223d10cfd.png)
+
+## Composer 
+Get composer
+https://getcomposer.org/
+
+See the market
+https://packagist.org/
+
+Start with composer 
+create a main folder of your project to keep all files
+Add this command to your terminal to start with the environment. 
+
+```
+composer init
+```
+![image](https://user-images.githubusercontent.com/43184649/235318688-b84243db-a0aa-4ced-b5a0-e44fb1707af2.png)
+
+If you do not need more specifications you can just press only enter on every question
+![image](https://user-images.githubusercontent.com/43184649/235318720-1f12600d-15f1-416b-87cf-b68d3649b9d5.png)
+
+
