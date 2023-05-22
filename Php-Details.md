@@ -352,3 +352,19 @@ require 'vendor/autoload.php';
 
 
 The src is to create all the files of your MVC project 
+
+### Need to add more packages after installation?
+
+Search here https://packagist.org/ 
+
+Like jwt.
+They give you the instructions to install:
+
+![image](https://github.com/deanminik/phpdetails/assets/43184649/7efdc833-703b-4a94-850f-ca4fb259a8a8)
+
+So go to your terminal inside your folder like this 
+
+![image](https://github.com/deanminik/phpdetails/assets/43184649/416faa73-8fb7-4611-b440-230282b2020e)
+
+
+composer require firebase/php-jwt
